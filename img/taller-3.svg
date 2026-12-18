@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560" role="img" aria-label="Detalle de ensambles y acabados de madera">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EEF0E4"/>
+      <stop offset="1" stop-color="#CCD4BC"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A06B3C"/>
+      <stop offset="1" stop-color="#6B4226"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C58A4B"/>
+      <stop offset="1" stop-color="#7A4E2B"/>
+    </linearGradient>
+    <pattern id="grain" width="64" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 10 Q 16 4 32 10 T 64 10" fill="none" stroke="#2C1E16" stroke-opacity=".24" stroke-width="2.4"/>
+    </pattern>
+  </defs>
+
+  <rect width="560" height="560" fill="url(#bg)"/>
+  <circle cx="470" cy="90" r="120" fill="#C8892F" fill-opacity=".16"/>
+  <circle cx="90" cy="470" r="110" fill="#5D4037" fill-opacity=".08"/>
+
+  <ellipse cx="280" cy="492" rx="210" ry="22" fill="#2C1E16" opacity=".15"/>
+
+  <!-- horizontal board with notches -->
+  <g>
+    <rect x="36" y="236" width="488" height="112" rx="16" fill="url(#w1)"/>
+    <rect x="36" y="236" width="488" height="112" rx="16" fill="url(#grain)"/>
+
+    <!-- vertical board -->
+    <rect x="216" y="56" width="128" height="440" rx="16" fill="url(#w2)"/>
+    <rect x="216" y="56" width="128" height="440" rx="16" fill="url(#grain)"/>
+
+    <!-- dovetail pins -->
+    <g fill="#5D4037">
+      <path d="M216 260 L180 250 L180 286 L216 276 Z"/>
+      <path d="M344 260 L380 250 L380 286 L344 276 Z"/>
+      <path d="M216 310 L180 300 L180 336 L216 326 Z"/>
+      <path d="M344 310 L380 300 L380 336 L344 326 Z"/>
+    </g>
+    <g fill="#C8892F" fill-opacity=".85">
+      <path d="M216 262 L188 254 L188 282 L216 274 Z"/>
+      <path d="M344 262 L372 254 L372 282 L344 274 Z"/>
+    </g>
+
+    <rect x="36" y="236" width="488" height="112" rx="16" fill="none" stroke="#2C1E16" stroke-opacity=".18" stroke-width="3"/>
+  </g>
+
+  <!-- chisel -->
+  <g transform="rotate(32 420 420)">
+    <rect x="356" y="404" width="96" height="22" rx="8" fill="#B5563A"/>
+    <rect x="452" y="408" width="72" height="14" rx="5" fill="#8C9398"/>
+    <path d="M524 408 L544 415 L524 422 Z" fill="#C9CFD3"/>
+  </g>
+
+  <!-- pencil -->
+  <g transform="rotate(-24 120 430)">
+    <rect x="62" y="422" width="96" height="14" rx="4" fill="#E7B66A"/>
+    <path d="M158 422 L176 429 L158 436 Z" fill="#F1E7D5"/>
+    <rect x="62" y="422" width="14" height="14" rx="3" fill="#B5563A"/>
+  </g>
+</svg>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Encargos a medida | Aserradero y Carpintería Santana</title>
+  <meta name="description" content="Cuéntanos qué mueble imaginas y lo fabricamos a tu medida. Completa el formulario y envía tu solicitud por WhatsApp.">
+  <meta name="theme-color" content="#2C1E16">
+  
+  <meta property="og:title" content="Encargos a medida | Aserradero y Carpintería Santana">
+  <meta property="og:description" content="Cuéntanos qué mueble imaginas y lo fabricamos a tu medida. Completa el formulario y envía tu solicitud por WhatsApp.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/aserraderosantana/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/aserraderosantana/css/styles.css">
+</head>
+<body class="page-encargos" data-whatsapp="" data-shop="Aserradero y Carpintería Santana" data-currency-symbol="Q" data-page="encargos">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header" data-site-header>
+  <div class="container header-inner">
+    <a class="brand" href="/aserraderosantana/" aria-label="Aserradero y Carpintería Santana — Inicio">
+      <img class="brand-mark" src="/aserraderosantana/img/logo.svg" alt="" width="44" height="44">
+      <span class="brand-text">
+        <span class="brand-name">Aserradero y Carpintería Santana</span>
+        <span class="brand-tag">Carpintería artesanal</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" id="menu-principal" aria-label="Navegación principal" data-nav>
+      <ul class="nav-list">
+        <li><a class="nav-link" href="/aserraderosantana/">Inicio</a></li>
+        <li><a class="nav-link" href="/aserraderosantana/tienda">Tienda</a></li>
+        <li><a class="nav-link" href="/aserraderosantana/taller">Taller</a></li>
+        <li><a class="nav-link is-active" href="/aserraderosantana/encargos" aria-current=&#34;page&#34;>Encargos</a></li>
+        <li><a class="nav-link" href="/aserraderosantana/contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="cart-button" type="button" data-cart-open aria-label="Abrir carrito de compras" aria-haspopup="dialog" aria-controls="cart-drawer">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+          <path d="M4 5h2.2l1.6 10.2a1.5 1.5 0 0 0 1.5 1.3h8.1a1.5 1.5 0 0 0 1.5-1.2L20.5 8H7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="10" cy="19.5" r="1.4" fill="currentColor"/>
+          <circle cx="17" cy="19.5" r="1.4" fill="currentColor"/>
+        </svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-nav-toggle>
+        <span class="sr-only" data-nav-toggle-label>Abrir menú</span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+
+<main id="contenido">
+  <section class="page-header page-header-grain" aria-labelledby="encargos-title">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="/aserraderosantana/">Inicio</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Encargos</span>
+      </nav>
+      <p class="eyebrow">Muebles a medida</p>
+      <h1 id="encargos-title" class="page-title">Encargos a tu medida</h1>
+      <p class="page-lead">Cuéntanos qué mueble imaginas. Completa el formulario y enviaremos tu solicitud directo a nuestro WhatsApp para cotizarla contigo.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Formulario de encargo">
+    <div class="container encargo-layout">
+      <div class="form-card">
+        <h2 class="form-title">Solicita tu encargo</h2>
+        <p class="form-intro">Los campos marcados con <span aria-hidden="true">*</span><span class="sr-only">asterisco</span> son obligatorios. Al enviar se abrirá WhatsApp con tu mensaje listo.</p>
+
+        <form class="wa-form" data-wa-form data-form-kind="encargo" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="encargo-nombre">Nombre completo <span aria-hidden="true">*</span></label>
+              <input type="text" id="encargo-nombre" name="nombre" autocomplete="name" maxlength="80" required aria-describedby="encargo-nombre-error">
+              <p class="field-error" id="encargo-nombre-error" data-error-for="nombre" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="encargo-telefono">Teléfono o WhatsApp <span aria-hidden="true">*</span></label>
+              <input type="tel" id="encargo-telefono" name="telefono" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="Ej. 55 1234 5678" required aria-describedby="encargo-telefono-error">
+              <p class="field-error" id="encargo-telefono-error" data-error-for="telefono" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="encargo-tipo">Tipo de encargo <span aria-hidden="true">*</span></label>
+              <select id="encargo-tipo" name="tipo" required aria-describedby="encargo-tipo-error">
+                <option value="">Selecciona una opción</option>
+                
+                <option value="Mueble a medida">Mueble a medida</option>
+                
+                <option value="Mesa o comedor">Mesa o comedor</option>
+                
+                <option value="Sillas o bancas">Sillas o bancas</option>
+                
+                <option value="Alacena o repisa">Alacena o repisa</option>
+                
+                <option value="Closet o vestidor">Closet o vestidor</option>
+                
+                <option value="Puerta o ventana">Puerta o ventana</option>
+                
+                <option value="Cocina integral">Cocina integral</option>
+                
+                <option value="Otro proyecto">Otro proyecto</option>
+                
+              </select>
+              <p class="field-error" id="encargo-tipo-error" data-error-for="tipo" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="encargo-medidas">Medidas aproximadas</label>
+              <input type="text" id="encargo-medidas" name="medidas" maxlength="120" placeholder="Ej. 180 × 90 × 76 cm">
+            </div>
+
+            <div class="field">
+              <label for="encargo-madera">Madera preferida</label>
+              <select id="encargo-madera" name="madera">
+                <option value="">Me da igual / me orienten</option>
+                
+                <option value="Parota">Parota</option>
+                
+                <option value="Encino">Encino</option>
+                
+                <option value="Pino">Pino</option>
+                
+                <option value="Cedro">Cedro</option>
+                
+                <option value="Teca">Teca</option>
+                
+                <option value="Nogal">Nogal</option>
+                
+                <option value="A definir con el taller">A definir con el taller</option>
+                
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="encargo-plazo">Plazo deseado</label>
+              <select id="encargo-plazo" name="plazo">
+                <option value="">Sin preferencia</option>
+                <option value="Sin prisa">Sin prisa</option>
+                <option value="En 2 a 4 semanas">En 2 a 4 semanas</option>
+                <option value="En 1 a 2 meses">En 1 a 2 meses</option>
+                <option value="Urgente (consultar)">Urgente (consultar)</option>
+              </select>
+            </div>
+
+            <div class="field field-full">
+              <label for="encargo-descripcion">Cuéntanos sobre tu proyecto <span aria-hidden="true">*</span></label>
+              <textarea id="encargo-descripcion" name="descripcion" rows="5" maxlength="1200" placeholder="Describe el mueble, el estilo, el uso y cualquier detalle que tengas en mente." required aria-describedby="encargo-descripcion-error"></textarea>
+              <p class="field-error" id="encargo-descripcion-error" data-error-for="descripcion" hidden></p>
+            </div>
+          </div>
+
+          <div class="hp-field" aria-hidden="true">
+            <label for="encargo-website">No llenar este campo</label>
+            <input type="text" id="encargo-website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-submit-row">
+            <button type="submit" class="btn btn-whatsapp btn-lg">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.8 7.9c.3-.1.6 0 .8.4l.7 1.5c.1.3.1.5-.1.7l-.5.6c-.2.2-.2.4-.1.6.5 1 1.4 1.9 2.4 2.4.2.1.4.1.6-.1l.6-.5c.2-.2.4-.2.7-.1l1.5.7c.4.2.5.5.4.8-.2.7-1 1.3-1.8 1.3-2.9 0-6-3.1-6-6 0-.8.6-1.6 1.3-1.8Z" fill="currentColor"/></svg>
+              Enviar solicitud por WhatsApp
+            </button>
+            <p class="form-hint">No se guarda nada en esta página: tu solicitud se convierte en un mensaje de WhatsApp que tú envías.</p>
+          </div>
+
+          <div class="form-status" data-form-status role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+
+      <aside class="info-panel" aria-labelledby="encargo-info-title">
+        <h2 id="encargo-info-title" class="info-panel-title">¿Cómo sigue el proceso?</h2>
+        <ol class="info-steps">
+          <li>
+            <strong>Envías tu idea</strong>
+            <span>Completa el formulario y envíanos el mensaje por WhatsApp.</span>
+          </li>
+          <li>
+            <strong>Platicamos detalles</strong>
+            <span>Te hacemos preguntas para entender medidas, estilo y uso.</span>
+          </li>
+          <li>
+            <strong>Recibes una propuesta</strong>
+            <span>Te compartimos tiempos, madera sugerida y presupuesto.</span>
+          </li>
+          <li>
+            <strong>Manos a la obra</strong>
+            <span>Con tu aprobación, empezamos a fabricar tu mueble.</span>
+          </li>
+        </ol>
+        <div class="info-panel-cta">
+          <p>¿Prefieres escribirnos directamente?</p>
+          
+          <a class="btn btn-outline btn-block" href="/aserraderosantana/contacto">Ver datos de contacto</a>
+          
+          
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="/aserraderosantana/" aria-label="Aserradero y Carpintería Santana — Inicio">
+        <img class="brand-mark" src="/aserraderosantana/img/logo.svg" alt="" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-name">Aserradero y Carpintería Santana</span>
+          <span class="brand-tag">Carpintería artesanal</span>
+        </span>
+      </a>
+      <p class="footer-blurb">Muebles de madera hechos a mano, diseñados para acompañarte muchos años.</p>
+      
+    </div>
+
+    <nav class="footer-col" aria-label="Enlaces del sitio">
+      <h2 class="footer-title">Explora</h2>
+      <ul class="footer-links">
+        <li><a href="/aserraderosantana/">Inicio</a></li>
+        <li><a href="/aserraderosantana/tienda">Tienda</a></li>
+        <li><a href="/aserraderosantana/taller">Nuestro taller</a></li>
+        <li><a href="/aserraderosantana/encargos">Encargos a medida</a></li>
+        <li><a href="/aserraderosantana/contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-col">
+      <h2 class="footer-title">Contacto</h2>
+      <ul class="footer-contact">
+        
+        
+        
+        
+      </ul>
+      
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>&copy; 2026 Aserradero y Carpintería Santana. Todos los derechos reservados.</p>
+      
+    </div>
+  </div>
+</footer>
+
+<div class="cart-layer" data-cart-layer hidden>
+  <div class="cart-overlay" data-cart-close aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1">
+    <header class="cart-head">
+      <div>
+        <p class="eyebrow">Tu selección</p>
+        <h2 id="cart-title" class="cart-title">Carrito</h2>
+      </div>
+      <button type="button" class="icon-button" data-cart-close aria-label="Cerrar carrito">
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+
+    <div class="cart-body">
+      <div class="cart-empty" data-cart-empty>
+        <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false">
+          <path d="M8 10h6l3.2 20.4a3 3 0 0 0 3 2.6h15.6a3 3 0 0 0 3-2.4L42 16H16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="20" cy="39" r="2.6" fill="currentColor"/>
+          <circle cx="35" cy="39" r="2.6" fill="currentColor"/>
+        </svg>
+        <p class="cart-empty-title">Tu carrito está vacío</p>
+        <p class="cart-empty-text">Explora la tienda y añade las piezas que te gusten.</p>
+        <a class="btn btn-outline btn-sm" href="/aserraderosantana/tienda" data-cart-close>Ir a la tienda</a>
+      </div>
+
+      <ul class="cart-items" data-cart-items aria-live="polite"></ul>
+
+      <div class="cart-note-wrap" data-cart-extra>
+        <label for="cart-note">Nota para el pedido (opcional)</label>
+        <textarea id="cart-note" rows="2" maxlength="300" data-cart-note placeholder="Ej. ¿Hacen envíos a otro departamento?"></textarea>
+      </div>
+    </div>
+
+    <footer class="cart-foot" data-cart-extra>
+      <div class="cart-total">
+        <span>Total estimado</span>
+        <strong data-cart-total>Q 0.00</strong>
+      </div>
+      <a class="btn btn-whatsapp" data-cart-whatsapp href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.8 7.9c.3-.1.6 0 .8.4l.7 1.5c.1.3.1.5-.1.7l-.5.6c-.2.2-.2.4-.1.6.5 1 1.4 1.9 2.4 2.4.2.1.4.1.6-.1l.6-.5c.2-.2.4-.2.7-.1l1.5.7c.4.2.5.5.4.8-.2.7-1 1.3-1.8 1.3-2.9 0-6-3.1-6-6 0-.8.6-1.6 1.3-1.8Z" fill="currentColor"/></svg>
+        Enviar pedido por WhatsApp
+      </a>
+      <div class="cart-foot-links">
+        <a class="link-quiet" href="/aserraderosantana/carrito" data-cart-close>Ver carrito completo</a>
+        <button type="button" class="link-quiet" data-cart-clear>Vaciar carrito</button>
+      </div>
+    </footer>
+  </aside>
+</div>
+
+
+<script src="/aserraderosantana/js/cart.js" defer></script>
+<script src="/aserraderosantana/js/main.js" defer></script>
+</body>
+</html>
+

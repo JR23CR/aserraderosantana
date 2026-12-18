@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Imagen de referencia de Aserradero y Carpintería Santana">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4E9D8"/>
+      <stop offset="1" stop-color="#E2CDAE"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9A6A3E"/>
+      <stop offset="0.55" stop-color="#6B4226"/>
+      <stop offset="1" stop-color="#4A2C18"/>
+    </linearGradient>
+    <pattern id="grain" width="60" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 10 Q 15 4 30 10 T 60 10" fill="none" stroke="#2C1E16" stroke-opacity=".2" stroke-width="2.2"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="650" cy="120" r="170" fill="#C8892F" fill-opacity=".16"/>
+  <circle cx="120" cy="520" r="130" fill="#7C8B6F" fill-opacity=".16"/>
+  <rect x="150" y="250" width="500" height="46" rx="14" fill="url(#wood)"/>
+  <rect x="150" y="250" width="500" height="46" rx="14" fill="url(#grain)"/>
+  <rect x="190" y="298" width="420" height="26" fill="#5D4037"/>
+  <rect x="210" y="318" width="38" height="190" rx="9" fill="#4A2C18"/>
+  <rect x="552" y="318" width="38" height="190" rx="9" fill="#4A2C18"/>
+  <rect x="232" y="468" width="336" height="18" rx="7" fill="#3E2615"/>
+  <ellipse cx="400" cy="510" rx="270" ry="20" fill="#2C1E16" fill-opacity=".14"/>
+  <text x="400" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#5D4037" opacity=".8">Aserradero y Carpintería Santana</text>
+</svg>
